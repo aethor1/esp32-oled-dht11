@@ -3,3 +3,14 @@
 .vscode/c_cpp_properties.json
 .vscode/launch.json
 .vscode/ipch
+.pio/
+.vscode/
+__pycache__/
+*.bin
+*.elf
+*.o
+.env
+.env.*
+secrets.h
+Thumbs.db
+.DS_Store
